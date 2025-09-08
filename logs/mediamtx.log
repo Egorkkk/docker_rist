@@ -26,3 +26,1315 @@
 2025/08/30 07:55:42 INF configuration loaded from /etc/mediamtx.yml
 2025/08/30 07:55:42 INF [RTMP] listener opened on :1935
 2025/08/30 07:55:42 INF [SRT] listener opened on :8890 (UDP)
+2025/09/07 15:55:32 INF MediaMTX v1.14.0
+2025/09/07 15:55:32 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 15:55:32 ERR listen tcp :1935: bind: address already in use
+2025/09/07 15:55:32 INF waiting for running hooks
+2025/09/07 15:55:33 INF MediaMTX v1.14.0
+2025/09/07 15:55:33 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 15:55:33 ERR listen tcp :1935: bind: address already in use
+2025/09/07 15:55:33 INF waiting for running hooks
+2025/09/07 15:55:34 INF MediaMTX v1.14.0
+2025/09/07 15:55:34 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 15:55:34 ERR listen tcp :1935: bind: address already in use
+2025/09/07 15:55:34 INF waiting for running hooks
+2025/09/07 15:55:34 INF MediaMTX v1.14.0
+2025/09/07 15:55:34 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 15:55:34 ERR listen tcp :1935: bind: address already in use
+2025/09/07 15:55:34 INF waiting for running hooks
+2025/09/07 15:55:36 INF MediaMTX v1.14.0
+2025/09/07 15:55:36 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 15:55:36 ERR listen tcp :1935: bind: address already in use
+2025/09/07 15:55:36 INF waiting for running hooks
+2025/09/07 15:55:38 INF MediaMTX v1.14.0
+2025/09/07 15:55:38 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 15:55:38 ERR listen tcp :1935: bind: address already in use
+2025/09/07 15:55:38 INF waiting for running hooks
+2025/09/07 15:55:41 INF MediaMTX v1.14.0
+2025/09/07 15:55:41 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 15:55:41 ERR listen tcp :1935: bind: address already in use
+2025/09/07 15:55:41 INF waiting for running hooks
+2025/09/07 15:55:48 INF MediaMTX v1.14.0
+2025/09/07 15:55:48 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 15:55:48 ERR listen tcp :1935: bind: address already in use
+2025/09/07 15:55:48 INF waiting for running hooks
+2025/09/07 15:56:01 INF MediaMTX v1.14.0
+2025/09/07 15:56:01 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 15:56:01 ERR listen tcp :1935: bind: address already in use
+2025/09/07 15:56:01 INF waiting for running hooks
+2025/09/07 15:56:27 INF MediaMTX v1.14.0
+2025/09/07 15:56:27 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 15:56:27 ERR listen tcp :1935: bind: address already in use
+2025/09/07 15:56:27 INF waiting for running hooks
+2025/09/07 15:57:19 INF MediaMTX v1.14.0
+2025/09/07 15:57:19 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 15:57:19 ERR listen tcp :1935: bind: address already in use
+2025/09/07 15:57:19 INF waiting for running hooks
+2025/09/07 15:58:20 INF MediaMTX v1.14.0
+2025/09/07 15:58:20 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 15:58:20 ERR listen tcp :1935: bind: address already in use
+2025/09/07 15:58:20 INF waiting for running hooks
+2025/09/07 15:59:20 INF MediaMTX v1.14.0
+2025/09/07 15:59:20 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 15:59:20 ERR listen tcp :1935: bind: address already in use
+2025/09/07 15:59:20 INF waiting for running hooks
+2025/09/07 16:00:20 INF MediaMTX v1.14.0
+2025/09/07 16:00:20 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:00:20 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:00:20 INF waiting for running hooks
+2025/09/07 16:01:21 INF MediaMTX v1.14.0
+2025/09/07 16:01:21 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:01:21 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:01:21 INF waiting for running hooks
+2025/09/07 16:02:21 INF MediaMTX v1.14.0
+2025/09/07 16:02:21 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:02:21 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:02:21 INF waiting for running hooks
+2025/09/07 16:03:22 INF MediaMTX v1.14.0
+2025/09/07 16:03:22 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:03:22 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:03:22 INF waiting for running hooks
+2025/09/07 16:04:22 INF MediaMTX v1.14.0
+2025/09/07 16:04:22 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:04:22 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:04:22 INF waiting for running hooks
+2025/09/07 16:05:23 INF MediaMTX v1.14.0
+2025/09/07 16:05:23 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:05:23 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:05:23 INF waiting for running hooks
+2025/09/07 16:06:23 INF MediaMTX v1.14.0
+2025/09/07 16:06:23 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:06:23 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:06:23 INF waiting for running hooks
+2025/09/07 16:07:23 INF MediaMTX v1.14.0
+2025/09/07 16:07:23 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:07:23 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:07:23 INF waiting for running hooks
+2025/09/07 16:08:24 INF MediaMTX v1.14.0
+2025/09/07 16:08:24 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:08:24 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:08:24 INF waiting for running hooks
+2025/09/07 16:09:24 INF MediaMTX v1.14.0
+2025/09/07 16:09:24 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:09:24 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:09:24 INF waiting for running hooks
+2025/09/07 16:10:25 INF MediaMTX v1.14.0
+2025/09/07 16:10:25 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:10:25 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:10:25 INF waiting for running hooks
+2025/09/07 16:11:25 INF MediaMTX v1.14.0
+2025/09/07 16:11:25 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:11:25 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:11:25 INF waiting for running hooks
+2025/09/07 16:12:26 INF MediaMTX v1.14.0
+2025/09/07 16:12:26 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:12:26 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:12:26 INF waiting for running hooks
+2025/09/07 16:13:26 INF MediaMTX v1.14.0
+2025/09/07 16:13:26 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:13:26 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:13:26 INF waiting for running hooks
+2025/09/07 16:14:26 INF MediaMTX v1.14.0
+2025/09/07 16:14:26 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:14:26 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:14:26 INF waiting for running hooks
+2025/09/07 16:15:27 INF MediaMTX v1.14.0
+2025/09/07 16:15:27 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:15:27 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:15:27 INF waiting for running hooks
+2025/09/07 16:16:27 INF MediaMTX v1.14.0
+2025/09/07 16:16:27 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:16:27 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:16:27 INF waiting for running hooks
+2025/09/07 16:17:28 INF MediaMTX v1.14.0
+2025/09/07 16:17:28 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:17:28 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:17:28 INF waiting for running hooks
+2025/09/07 16:18:28 INF MediaMTX v1.14.0
+2025/09/07 16:18:28 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:18:28 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:18:28 INF waiting for running hooks
+2025/09/07 16:19:29 INF MediaMTX v1.14.0
+2025/09/07 16:19:29 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:19:29 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:19:29 INF waiting for running hooks
+2025/09/07 16:20:29 INF MediaMTX v1.14.0
+2025/09/07 16:20:29 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:20:29 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:20:29 INF waiting for running hooks
+2025/09/07 16:21:29 INF MediaMTX v1.14.0
+2025/09/07 16:21:29 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:21:29 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:21:29 INF waiting for running hooks
+2025/09/07 16:22:30 INF MediaMTX v1.14.0
+2025/09/07 16:22:30 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:22:30 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:22:30 INF waiting for running hooks
+2025/09/07 16:23:30 INF MediaMTX v1.14.0
+2025/09/07 16:23:30 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:23:30 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:23:30 INF waiting for running hooks
+2025/09/07 16:24:31 INF MediaMTX v1.14.0
+2025/09/07 16:24:31 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:24:31 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:24:31 INF waiting for running hooks
+2025/09/07 16:25:31 INF MediaMTX v1.14.0
+2025/09/07 16:25:31 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:25:31 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:25:31 INF waiting for running hooks
+2025/09/07 16:26:32 INF MediaMTX v1.14.0
+2025/09/07 16:26:32 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:26:32 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:26:32 INF waiting for running hooks
+2025/09/07 16:27:32 INF MediaMTX v1.14.0
+2025/09/07 16:27:32 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:27:32 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:27:32 INF waiting for running hooks
+2025/09/07 16:28:32 INF MediaMTX v1.14.0
+2025/09/07 16:28:32 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:28:32 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:28:32 INF waiting for running hooks
+2025/09/07 16:29:33 INF MediaMTX v1.14.0
+2025/09/07 16:29:33 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:29:33 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:29:33 INF waiting for running hooks
+2025/09/07 16:30:33 INF MediaMTX v1.14.0
+2025/09/07 16:30:33 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:30:33 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:30:33 INF waiting for running hooks
+2025/09/07 16:31:34 INF MediaMTX v1.14.0
+2025/09/07 16:31:34 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:31:34 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:31:34 INF waiting for running hooks
+2025/09/07 16:32:34 INF MediaMTX v1.14.0
+2025/09/07 16:32:34 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:32:34 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:32:34 INF waiting for running hooks
+2025/09/07 16:33:34 INF MediaMTX v1.14.0
+2025/09/07 16:33:34 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:33:34 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:33:34 INF waiting for running hooks
+2025/09/07 16:34:35 INF MediaMTX v1.14.0
+2025/09/07 16:34:35 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:34:35 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:34:35 INF waiting for running hooks
+2025/09/07 16:35:35 INF MediaMTX v1.14.0
+2025/09/07 16:35:35 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:35:35 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:35:35 INF waiting for running hooks
+2025/09/07 16:36:36 INF MediaMTX v1.14.0
+2025/09/07 16:36:36 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:36:36 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:36:36 INF waiting for running hooks
+2025/09/07 16:37:36 INF MediaMTX v1.14.0
+2025/09/07 16:37:36 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:37:36 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:37:36 INF waiting for running hooks
+2025/09/07 16:38:37 INF MediaMTX v1.14.0
+2025/09/07 16:38:37 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:38:37 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:38:37 INF waiting for running hooks
+2025/09/07 16:39:37 INF MediaMTX v1.14.0
+2025/09/07 16:39:37 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:39:37 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:39:37 INF waiting for running hooks
+2025/09/07 16:40:37 INF MediaMTX v1.14.0
+2025/09/07 16:40:37 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:40:37 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:40:37 INF waiting for running hooks
+2025/09/07 16:41:38 INF MediaMTX v1.14.0
+2025/09/07 16:41:38 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:41:38 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:41:38 INF waiting for running hooks
+2025/09/07 16:42:38 INF MediaMTX v1.14.0
+2025/09/07 16:42:38 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:42:38 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:42:38 INF waiting for running hooks
+2025/09/07 16:43:39 INF MediaMTX v1.14.0
+2025/09/07 16:43:39 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:43:39 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:43:39 INF waiting for running hooks
+2025/09/07 16:44:39 INF MediaMTX v1.14.0
+2025/09/07 16:44:39 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:44:39 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:44:39 INF waiting for running hooks
+2025/09/07 16:45:40 INF MediaMTX v1.14.0
+2025/09/07 16:45:40 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:45:40 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:45:40 INF waiting for running hooks
+2025/09/07 16:46:40 INF MediaMTX v1.14.0
+2025/09/07 16:46:40 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:46:40 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:46:40 INF waiting for running hooks
+2025/09/07 16:47:40 INF MediaMTX v1.14.0
+2025/09/07 16:47:40 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:47:40 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:47:40 INF waiting for running hooks
+2025/09/07 16:48:41 INF MediaMTX v1.14.0
+2025/09/07 16:48:41 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:48:41 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:48:41 INF waiting for running hooks
+2025/09/07 16:49:41 INF MediaMTX v1.14.0
+2025/09/07 16:49:41 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:49:41 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:49:41 INF waiting for running hooks
+2025/09/07 16:50:42 INF MediaMTX v1.14.0
+2025/09/07 16:50:42 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:50:42 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:50:42 INF waiting for running hooks
+2025/09/07 16:51:42 INF MediaMTX v1.14.0
+2025/09/07 16:51:42 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:51:42 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:51:42 INF waiting for running hooks
+2025/09/07 16:52:43 INF MediaMTX v1.14.0
+2025/09/07 16:52:43 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:52:43 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:52:43 INF waiting for running hooks
+2025/09/07 16:53:43 INF MediaMTX v1.14.0
+2025/09/07 16:53:43 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:53:43 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:53:43 INF waiting for running hooks
+2025/09/07 16:54:43 INF MediaMTX v1.14.0
+2025/09/07 16:54:43 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:54:43 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:54:43 INF waiting for running hooks
+2025/09/07 16:55:44 INF MediaMTX v1.14.0
+2025/09/07 16:55:44 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:55:44 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:55:44 INF waiting for running hooks
+2025/09/07 16:56:44 INF MediaMTX v1.14.0
+2025/09/07 16:56:44 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:56:44 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:56:44 INF waiting for running hooks
+2025/09/07 16:57:45 INF MediaMTX v1.14.0
+2025/09/07 16:57:45 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:57:45 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:57:45 INF waiting for running hooks
+2025/09/07 16:58:45 INF MediaMTX v1.14.0
+2025/09/07 16:58:45 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:58:45 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:58:45 INF waiting for running hooks
+2025/09/07 16:59:45 INF MediaMTX v1.14.0
+2025/09/07 16:59:45 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 16:59:45 ERR listen tcp :1935: bind: address already in use
+2025/09/07 16:59:45 INF waiting for running hooks
+2025/09/07 17:00:46 INF MediaMTX v1.14.0
+2025/09/07 17:00:46 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 17:00:46 ERR listen tcp :1935: bind: address already in use
+2025/09/07 17:00:46 INF waiting for running hooks
+2025/09/07 17:01:46 INF MediaMTX v1.14.0
+2025/09/07 17:01:46 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 17:01:46 ERR listen tcp :1935: bind: address already in use
+2025/09/07 17:01:46 INF waiting for running hooks
+2025/09/07 17:02:47 INF MediaMTX v1.14.0
+2025/09/07 17:02:47 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 17:02:47 ERR listen tcp :1935: bind: address already in use
+2025/09/07 17:02:47 INF waiting for running hooks
+2025/09/07 17:03:47 INF MediaMTX v1.14.0
+2025/09/07 17:03:47 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 17:03:47 ERR listen tcp :1935: bind: address already in use
+2025/09/07 17:03:47 INF waiting for running hooks
+2025/09/07 17:04:48 INF MediaMTX v1.14.0
+2025/09/07 17:04:48 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 17:04:48 ERR listen tcp :1935: bind: address already in use
+2025/09/07 17:04:48 INF waiting for running hooks
+2025/09/07 17:05:48 INF MediaMTX v1.14.0
+2025/09/07 17:05:48 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 17:05:48 ERR listen tcp :1935: bind: address already in use
+2025/09/07 17:05:48 INF waiting for running hooks
+2025/09/07 17:06:48 INF MediaMTX v1.14.0
+2025/09/07 17:06:48 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 17:06:48 ERR listen tcp :1935: bind: address already in use
+2025/09/07 17:06:48 INF waiting for running hooks
+2025/09/07 17:07:49 INF MediaMTX v1.14.0
+2025/09/07 17:07:49 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 17:07:49 ERR listen tcp :1935: bind: address already in use
+2025/09/07 17:07:49 INF waiting for running hooks
+2025/09/07 17:08:49 INF MediaMTX v1.14.0
+2025/09/07 17:08:49 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 17:08:49 ERR listen tcp :1935: bind: address already in use
+2025/09/07 17:08:49 INF waiting for running hooks
+2025/09/07 17:09:50 INF MediaMTX v1.14.0
+2025/09/07 17:09:50 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 17:09:50 ERR listen tcp :1935: bind: address already in use
+2025/09/07 17:09:50 INF waiting for running hooks
+2025/09/07 17:10:50 INF MediaMTX v1.14.0
+2025/09/07 17:10:50 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 17:10:50 ERR listen tcp :1935: bind: address already in use
+2025/09/07 17:10:50 INF waiting for running hooks
+2025/09/07 17:11:51 INF MediaMTX v1.14.0
+2025/09/07 17:11:51 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 17:11:51 ERR listen tcp :1935: bind: address already in use
+2025/09/07 17:11:51 INF waiting for running hooks
+2025/09/07 17:12:51 INF MediaMTX v1.14.0
+2025/09/07 17:12:51 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 17:12:51 ERR listen tcp :1935: bind: address already in use
+2025/09/07 17:12:51 INF waiting for running hooks
+2025/09/07 17:13:51 INF MediaMTX v1.14.0
+2025/09/07 17:13:51 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 17:13:51 ERR listen tcp :1935: bind: address already in use
+2025/09/07 17:13:51 INF waiting for running hooks
+2025/09/07 17:14:52 INF MediaMTX v1.14.0
+2025/09/07 17:14:52 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 17:14:52 ERR listen tcp :1935: bind: address already in use
+2025/09/07 17:14:52 INF waiting for running hooks
+2025/09/07 17:15:52 INF MediaMTX v1.14.0
+2025/09/07 17:15:52 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 17:15:52 ERR listen tcp :1935: bind: address already in use
+2025/09/07 17:15:52 INF waiting for running hooks
+2025/09/07 17:16:53 INF MediaMTX v1.14.0
+2025/09/07 17:16:53 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 17:16:53 ERR listen tcp :1935: bind: address already in use
+2025/09/07 17:16:53 INF waiting for running hooks
+2025/09/07 17:17:53 INF MediaMTX v1.14.0
+2025/09/07 17:17:53 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 17:17:53 ERR listen tcp :1935: bind: address already in use
+2025/09/07 17:17:53 INF waiting for running hooks
+2025/09/07 17:18:54 INF MediaMTX v1.14.0
+2025/09/07 17:18:54 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 17:18:54 ERR listen tcp :1935: bind: address already in use
+2025/09/07 17:18:54 INF waiting for running hooks
+2025/09/07 17:19:54 INF MediaMTX v1.14.0
+2025/09/07 17:19:54 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 17:19:54 ERR listen tcp :1935: bind: address already in use
+2025/09/07 17:19:54 INF waiting for running hooks
+2025/09/07 17:20:54 INF MediaMTX v1.14.0
+2025/09/07 17:20:54 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 17:20:54 ERR listen tcp :1935: bind: address already in use
+2025/09/07 17:20:54 INF waiting for running hooks
+2025/09/07 17:21:55 INF MediaMTX v1.14.0
+2025/09/07 17:21:55 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 17:21:55 ERR listen tcp :1935: bind: address already in use
+2025/09/07 17:21:55 INF waiting for running hooks
+2025/09/07 17:22:55 INF MediaMTX v1.14.0
+2025/09/07 17:22:55 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 17:22:55 ERR listen tcp :1935: bind: address already in use
+2025/09/07 17:22:55 INF waiting for running hooks
+2025/09/07 17:23:56 INF MediaMTX v1.14.0
+2025/09/07 17:23:56 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 17:23:56 ERR listen tcp :1935: bind: address already in use
+2025/09/07 17:23:56 INF waiting for running hooks
+2025/09/07 17:24:56 INF MediaMTX v1.14.0
+2025/09/07 17:24:56 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 17:24:56 ERR listen tcp :1935: bind: address already in use
+2025/09/07 17:24:56 INF waiting for running hooks
+2025/09/07 17:25:56 INF MediaMTX v1.14.0
+2025/09/07 17:25:56 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 17:25:56 ERR listen tcp :1935: bind: address already in use
+2025/09/07 17:25:56 INF waiting for running hooks
+2025/09/07 17:26:57 INF MediaMTX v1.14.0
+2025/09/07 17:26:57 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 17:26:57 ERR listen tcp :1935: bind: address already in use
+2025/09/07 17:26:57 INF waiting for running hooks
+2025/09/07 17:27:57 INF MediaMTX v1.14.0
+2025/09/07 17:27:57 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 17:27:57 ERR listen tcp :1935: bind: address already in use
+2025/09/07 17:27:57 INF waiting for running hooks
+2025/09/07 17:28:58 INF MediaMTX v1.14.0
+2025/09/07 17:28:58 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 17:28:58 ERR listen tcp :1935: bind: address already in use
+2025/09/07 17:28:58 INF waiting for running hooks
+2025/09/07 17:29:58 INF MediaMTX v1.14.0
+2025/09/07 17:29:58 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 17:29:58 ERR listen tcp :1935: bind: address already in use
+2025/09/07 17:29:58 INF waiting for running hooks
+2025/09/07 17:30:59 INF MediaMTX v1.14.0
+2025/09/07 17:30:59 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 17:30:59 ERR listen tcp :1935: bind: address already in use
+2025/09/07 17:30:59 INF waiting for running hooks
+2025/09/07 17:31:59 INF MediaMTX v1.14.0
+2025/09/07 17:31:59 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 17:31:59 ERR listen tcp :1935: bind: address already in use
+2025/09/07 17:31:59 INF waiting for running hooks
+2025/09/07 17:32:59 INF MediaMTX v1.14.0
+2025/09/07 17:32:59 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 17:32:59 ERR listen tcp :1935: bind: address already in use
+2025/09/07 17:32:59 INF waiting for running hooks
+2025/09/07 17:34:00 INF MediaMTX v1.14.0
+2025/09/07 17:34:00 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 17:34:00 ERR listen tcp :1935: bind: address already in use
+2025/09/07 17:34:00 INF waiting for running hooks
+2025/09/07 17:35:00 INF MediaMTX v1.14.0
+2025/09/07 17:35:00 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 17:35:00 ERR listen tcp :1935: bind: address already in use
+2025/09/07 17:35:00 INF waiting for running hooks
+2025/09/07 17:36:01 INF MediaMTX v1.14.0
+2025/09/07 17:36:01 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 17:36:01 ERR listen tcp :1935: bind: address already in use
+2025/09/07 17:36:01 INF waiting for running hooks
+2025/09/07 17:37:01 INF MediaMTX v1.14.0
+2025/09/07 17:37:01 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 17:37:01 ERR listen tcp :1935: bind: address already in use
+2025/09/07 17:37:01 INF waiting for running hooks
+2025/09/07 17:38:02 INF MediaMTX v1.14.0
+2025/09/07 17:38:02 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 17:38:02 ERR listen tcp :1935: bind: address already in use
+2025/09/07 17:38:02 INF waiting for running hooks
+2025/09/07 17:39:02 INF MediaMTX v1.14.0
+2025/09/07 17:39:02 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 17:39:02 ERR listen tcp :1935: bind: address already in use
+2025/09/07 17:39:02 INF waiting for running hooks
+2025/09/07 17:40:02 INF MediaMTX v1.14.0
+2025/09/07 17:40:02 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 17:40:02 ERR listen tcp :1935: bind: address already in use
+2025/09/07 17:40:02 INF waiting for running hooks
+2025/09/07 17:41:03 INF MediaMTX v1.14.0
+2025/09/07 17:41:03 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 17:41:03 ERR listen tcp :1935: bind: address already in use
+2025/09/07 17:41:03 INF waiting for running hooks
+2025/09/07 17:42:03 INF MediaMTX v1.14.0
+2025/09/07 17:42:03 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 17:42:03 ERR listen tcp :1935: bind: address already in use
+2025/09/07 17:42:03 INF waiting for running hooks
+2025/09/07 17:43:04 INF MediaMTX v1.14.0
+2025/09/07 17:43:04 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 17:43:04 ERR listen tcp :1935: bind: address already in use
+2025/09/07 17:43:04 INF waiting for running hooks
+2025/09/07 17:44:04 INF MediaMTX v1.14.0
+2025/09/07 17:44:04 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 17:44:04 ERR listen tcp :1935: bind: address already in use
+2025/09/07 17:44:04 INF waiting for running hooks
+2025/09/07 17:45:05 INF MediaMTX v1.14.0
+2025/09/07 17:45:05 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 17:45:05 ERR listen tcp :1935: bind: address already in use
+2025/09/07 17:45:05 INF waiting for running hooks
+2025/09/07 17:46:05 INF MediaMTX v1.14.0
+2025/09/07 17:46:05 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 17:46:05 ERR listen tcp :1935: bind: address already in use
+2025/09/07 17:46:05 INF waiting for running hooks
+2025/09/07 17:47:05 INF MediaMTX v1.14.0
+2025/09/07 17:47:05 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 17:47:05 ERR listen tcp :1935: bind: address already in use
+2025/09/07 17:47:05 INF waiting for running hooks
+2025/09/07 17:48:06 INF MediaMTX v1.14.0
+2025/09/07 17:48:06 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 17:48:06 ERR listen tcp :1935: bind: address already in use
+2025/09/07 17:48:06 INF waiting for running hooks
+2025/09/07 17:49:06 INF MediaMTX v1.14.0
+2025/09/07 17:49:06 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 17:49:06 ERR listen tcp :1935: bind: address already in use
+2025/09/07 17:49:06 INF waiting for running hooks
+2025/09/07 17:50:07 INF MediaMTX v1.14.0
+2025/09/07 17:50:07 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 17:50:07 ERR listen tcp :1935: bind: address already in use
+2025/09/07 17:50:07 INF waiting for running hooks
+2025/09/07 17:51:07 INF MediaMTX v1.14.0
+2025/09/07 17:51:07 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 17:51:07 ERR listen tcp :1935: bind: address already in use
+2025/09/07 17:51:07 INF waiting for running hooks
+2025/09/07 17:52:08 INF MediaMTX v1.14.0
+2025/09/07 17:52:08 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 17:52:08 ERR listen tcp :1935: bind: address already in use
+2025/09/07 17:52:08 INF waiting for running hooks
+2025/09/07 17:53:08 INF MediaMTX v1.14.0
+2025/09/07 17:53:08 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 17:53:08 ERR listen tcp :1935: bind: address already in use
+2025/09/07 17:53:08 INF waiting for running hooks
+2025/09/07 17:54:08 INF MediaMTX v1.14.0
+2025/09/07 17:54:08 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 17:54:08 ERR listen tcp :1935: bind: address already in use
+2025/09/07 17:54:08 INF waiting for running hooks
+2025/09/07 17:55:09 INF MediaMTX v1.14.0
+2025/09/07 17:55:09 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 17:55:09 ERR listen tcp :1935: bind: address already in use
+2025/09/07 17:55:09 INF waiting for running hooks
+2025/09/07 17:56:09 INF MediaMTX v1.14.0
+2025/09/07 17:56:09 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 17:56:09 ERR listen tcp :1935: bind: address already in use
+2025/09/07 17:56:09 INF waiting for running hooks
+2025/09/07 17:57:10 INF MediaMTX v1.14.0
+2025/09/07 17:57:10 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 17:57:10 ERR listen tcp :1935: bind: address already in use
+2025/09/07 17:57:10 INF waiting for running hooks
+2025/09/07 17:58:10 INF MediaMTX v1.14.0
+2025/09/07 17:58:10 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 17:58:10 ERR listen tcp :1935: bind: address already in use
+2025/09/07 17:58:10 INF waiting for running hooks
+2025/09/07 17:59:10 INF MediaMTX v1.14.0
+2025/09/07 17:59:10 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 17:59:10 ERR listen tcp :1935: bind: address already in use
+2025/09/07 17:59:10 INF waiting for running hooks
+2025/09/07 18:00:11 INF MediaMTX v1.14.0
+2025/09/07 18:00:11 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:00:11 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:00:11 INF waiting for running hooks
+2025/09/07 18:01:11 INF MediaMTX v1.14.0
+2025/09/07 18:01:11 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:01:11 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:01:11 INF waiting for running hooks
+2025/09/07 18:02:12 INF MediaMTX v1.14.0
+2025/09/07 18:02:12 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:02:12 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:02:12 INF waiting for running hooks
+2025/09/07 18:03:12 INF MediaMTX v1.14.0
+2025/09/07 18:03:12 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:03:12 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:03:12 INF waiting for running hooks
+2025/09/07 18:04:13 INF MediaMTX v1.14.0
+2025/09/07 18:04:13 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:04:13 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:04:13 INF waiting for running hooks
+2025/09/07 18:05:13 INF MediaMTX v1.14.0
+2025/09/07 18:05:13 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:05:13 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:05:13 INF waiting for running hooks
+2025/09/07 18:06:13 INF MediaMTX v1.14.0
+2025/09/07 18:06:13 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:06:13 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:06:13 INF waiting for running hooks
+2025/09/07 18:07:14 INF MediaMTX v1.14.0
+2025/09/07 18:07:14 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:07:14 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:07:14 INF waiting for running hooks
+2025/09/07 18:08:14 INF MediaMTX v1.14.0
+2025/09/07 18:08:14 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:08:14 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:08:14 INF waiting for running hooks
+2025/09/07 18:09:15 INF MediaMTX v1.14.0
+2025/09/07 18:09:15 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:09:15 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:09:15 INF waiting for running hooks
+2025/09/07 18:10:15 INF MediaMTX v1.14.0
+2025/09/07 18:10:15 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:10:15 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:10:15 INF waiting for running hooks
+2025/09/07 18:11:16 INF MediaMTX v1.14.0
+2025/09/07 18:11:16 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:11:16 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:11:16 INF waiting for running hooks
+2025/09/07 18:12:16 INF MediaMTX v1.14.0
+2025/09/07 18:12:16 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:12:16 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:12:16 INF waiting for running hooks
+2025/09/07 18:13:16 INF MediaMTX v1.14.0
+2025/09/07 18:13:16 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:13:16 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:13:16 INF waiting for running hooks
+2025/09/07 18:14:17 INF MediaMTX v1.14.0
+2025/09/07 18:14:17 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:14:17 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:14:17 INF waiting for running hooks
+2025/09/07 18:15:17 INF MediaMTX v1.14.0
+2025/09/07 18:15:17 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:15:17 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:15:17 INF waiting for running hooks
+2025/09/07 18:16:18 INF MediaMTX v1.14.0
+2025/09/07 18:16:18 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:16:18 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:16:18 INF waiting for running hooks
+2025/09/07 18:17:18 INF MediaMTX v1.14.0
+2025/09/07 18:17:18 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:17:18 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:17:18 INF waiting for running hooks
+2025/09/07 18:18:18 INF MediaMTX v1.14.0
+2025/09/07 18:18:18 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:18:18 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:18:18 INF waiting for running hooks
+2025/09/07 18:19:19 INF MediaMTX v1.14.0
+2025/09/07 18:19:19 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:19:19 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:19:19 INF waiting for running hooks
+2025/09/07 18:20:19 INF MediaMTX v1.14.0
+2025/09/07 18:20:19 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:20:19 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:20:19 INF waiting for running hooks
+2025/09/07 18:21:20 INF MediaMTX v1.14.0
+2025/09/07 18:21:20 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:21:20 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:21:20 INF waiting for running hooks
+2025/09/07 18:22:20 INF MediaMTX v1.14.0
+2025/09/07 18:22:20 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:22:20 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:22:20 INF waiting for running hooks
+2025/09/07 18:23:21 INF MediaMTX v1.14.0
+2025/09/07 18:23:21 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:23:21 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:23:21 INF waiting for running hooks
+2025/09/07 18:24:21 INF MediaMTX v1.14.0
+2025/09/07 18:24:21 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:24:21 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:24:21 INF waiting for running hooks
+2025/09/07 18:25:21 INF MediaMTX v1.14.0
+2025/09/07 18:25:21 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:25:21 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:25:21 INF waiting for running hooks
+2025/09/07 18:26:22 INF MediaMTX v1.14.0
+2025/09/07 18:26:22 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:26:22 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:26:22 INF waiting for running hooks
+2025/09/07 18:27:22 INF MediaMTX v1.14.0
+2025/09/07 18:27:22 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:27:22 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:27:22 INF waiting for running hooks
+2025/09/07 18:28:23 INF MediaMTX v1.14.0
+2025/09/07 18:28:23 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:28:23 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:28:23 INF waiting for running hooks
+2025/09/07 18:29:23 INF MediaMTX v1.14.0
+2025/09/07 18:29:23 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:29:23 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:29:23 INF waiting for running hooks
+2025/09/07 18:30:24 INF MediaMTX v1.14.0
+2025/09/07 18:30:24 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:30:24 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:30:24 INF waiting for running hooks
+2025/09/07 18:31:24 INF MediaMTX v1.14.0
+2025/09/07 18:31:24 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:31:24 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:31:24 INF waiting for running hooks
+2025/09/07 18:32:24 INF MediaMTX v1.14.0
+2025/09/07 18:32:24 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:32:24 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:32:24 INF waiting for running hooks
+2025/09/07 18:33:25 INF MediaMTX v1.14.0
+2025/09/07 18:33:25 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:33:25 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:33:25 INF waiting for running hooks
+2025/09/07 18:34:25 INF MediaMTX v1.14.0
+2025/09/07 18:34:25 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:34:25 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:34:25 INF waiting for running hooks
+2025/09/07 18:35:26 INF MediaMTX v1.14.0
+2025/09/07 18:35:26 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:35:26 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:35:26 INF waiting for running hooks
+2025/09/07 18:36:26 INF MediaMTX v1.14.0
+2025/09/07 18:36:26 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:36:26 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:36:26 INF waiting for running hooks
+2025/09/07 18:37:27 INF MediaMTX v1.14.0
+2025/09/07 18:37:27 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:37:27 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:37:27 INF waiting for running hooks
+2025/09/07 18:38:27 INF MediaMTX v1.14.0
+2025/09/07 18:38:27 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:38:27 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:38:27 INF waiting for running hooks
+2025/09/07 18:39:27 INF MediaMTX v1.14.0
+2025/09/07 18:39:27 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:39:27 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:39:27 INF waiting for running hooks
+2025/09/07 18:40:28 INF MediaMTX v1.14.0
+2025/09/07 18:40:28 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:40:28 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:40:28 INF waiting for running hooks
+2025/09/07 18:41:28 INF MediaMTX v1.14.0
+2025/09/07 18:41:28 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:41:28 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:41:28 INF waiting for running hooks
+2025/09/07 18:42:29 INF MediaMTX v1.14.0
+2025/09/07 18:42:29 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:42:29 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:42:29 INF waiting for running hooks
+2025/09/07 18:43:29 INF MediaMTX v1.14.0
+2025/09/07 18:43:29 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:43:29 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:43:29 INF waiting for running hooks
+2025/09/07 18:44:29 INF MediaMTX v1.14.0
+2025/09/07 18:44:29 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:44:29 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:44:29 INF waiting for running hooks
+2025/09/07 18:45:30 INF MediaMTX v1.14.0
+2025/09/07 18:45:30 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:45:30 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:45:30 INF waiting for running hooks
+2025/09/07 18:46:30 INF MediaMTX v1.14.0
+2025/09/07 18:46:30 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:46:30 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:46:30 INF waiting for running hooks
+2025/09/07 18:47:31 INF MediaMTX v1.14.0
+2025/09/07 18:47:31 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:47:31 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:47:31 INF waiting for running hooks
+2025/09/07 18:48:31 INF MediaMTX v1.14.0
+2025/09/07 18:48:31 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:48:31 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:48:31 INF waiting for running hooks
+2025/09/07 18:49:32 INF MediaMTX v1.14.0
+2025/09/07 18:49:32 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:49:32 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:49:32 INF waiting for running hooks
+2025/09/07 18:50:32 INF MediaMTX v1.14.0
+2025/09/07 18:50:32 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:50:32 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:50:32 INF waiting for running hooks
+2025/09/07 18:51:32 INF MediaMTX v1.14.0
+2025/09/07 18:51:32 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:51:32 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:51:32 INF waiting for running hooks
+2025/09/07 18:52:33 INF MediaMTX v1.14.0
+2025/09/07 18:52:33 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:52:33 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:52:33 INF waiting for running hooks
+2025/09/07 18:53:33 INF MediaMTX v1.14.0
+2025/09/07 18:53:33 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:53:33 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:53:33 INF waiting for running hooks
+2025/09/07 18:54:34 INF MediaMTX v1.14.0
+2025/09/07 18:54:34 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:54:34 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:54:34 INF waiting for running hooks
+2025/09/07 18:55:34 INF MediaMTX v1.14.0
+2025/09/07 18:55:34 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:55:34 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:55:34 INF waiting for running hooks
+2025/09/07 18:56:35 INF MediaMTX v1.14.0
+2025/09/07 18:56:35 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:56:35 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:56:35 INF waiting for running hooks
+2025/09/07 18:57:35 INF MediaMTX v1.14.0
+2025/09/07 18:57:35 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:57:35 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:57:35 INF waiting for running hooks
+2025/09/07 18:58:35 INF MediaMTX v1.14.0
+2025/09/07 18:58:35 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:58:35 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:58:35 INF waiting for running hooks
+2025/09/07 18:59:36 INF MediaMTX v1.14.0
+2025/09/07 18:59:36 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 18:59:36 ERR listen tcp :1935: bind: address already in use
+2025/09/07 18:59:36 INF waiting for running hooks
+2025/09/07 19:00:36 INF MediaMTX v1.14.0
+2025/09/07 19:00:36 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 19:00:36 ERR listen tcp :1935: bind: address already in use
+2025/09/07 19:00:36 INF waiting for running hooks
+2025/09/07 19:01:37 INF MediaMTX v1.14.0
+2025/09/07 19:01:37 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 19:01:37 ERR listen tcp :1935: bind: address already in use
+2025/09/07 19:01:37 INF waiting for running hooks
+2025/09/07 19:02:37 INF MediaMTX v1.14.0
+2025/09/07 19:02:37 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 19:02:37 ERR listen tcp :1935: bind: address already in use
+2025/09/07 19:02:37 INF waiting for running hooks
+2025/09/07 19:03:38 INF MediaMTX v1.14.0
+2025/09/07 19:03:38 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 19:03:38 ERR listen tcp :1935: bind: address already in use
+2025/09/07 19:03:38 INF waiting for running hooks
+2025/09/07 19:04:38 INF MediaMTX v1.14.0
+2025/09/07 19:04:38 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 19:04:38 ERR listen tcp :1935: bind: address already in use
+2025/09/07 19:04:38 INF waiting for running hooks
+2025/09/07 19:05:38 INF MediaMTX v1.14.0
+2025/09/07 19:05:38 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 19:05:38 ERR listen tcp :1935: bind: address already in use
+2025/09/07 19:05:38 INF waiting for running hooks
+2025/09/07 19:06:39 INF MediaMTX v1.14.0
+2025/09/07 19:06:39 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 19:06:39 ERR listen tcp :1935: bind: address already in use
+2025/09/07 19:06:39 INF waiting for running hooks
+2025/09/07 19:07:39 INF MediaMTX v1.14.0
+2025/09/07 19:07:39 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 19:07:39 ERR listen tcp :1935: bind: address already in use
+2025/09/07 19:07:39 INF waiting for running hooks
+2025/09/07 19:08:40 INF MediaMTX v1.14.0
+2025/09/07 19:08:40 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 19:08:40 ERR listen tcp :1935: bind: address already in use
+2025/09/07 19:08:40 INF waiting for running hooks
+2025/09/07 19:09:40 INF MediaMTX v1.14.0
+2025/09/07 19:09:40 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 19:09:40 ERR listen tcp :1935: bind: address already in use
+2025/09/07 19:09:40 INF waiting for running hooks
+2025/09/07 19:10:41 INF MediaMTX v1.14.0
+2025/09/07 19:10:41 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 19:10:41 ERR listen tcp :1935: bind: address already in use
+2025/09/07 19:10:41 INF waiting for running hooks
+2025/09/07 19:11:41 INF MediaMTX v1.14.0
+2025/09/07 19:11:41 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 19:11:41 ERR listen tcp :1935: bind: address already in use
+2025/09/07 19:11:41 INF waiting for running hooks
+2025/09/07 19:12:41 INF MediaMTX v1.14.0
+2025/09/07 19:12:41 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 19:12:41 ERR listen tcp :1935: bind: address already in use
+2025/09/07 19:12:41 INF waiting for running hooks
+2025/09/07 19:13:42 INF MediaMTX v1.14.0
+2025/09/07 19:13:42 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 19:13:42 ERR listen tcp :1935: bind: address already in use
+2025/09/07 19:13:42 INF waiting for running hooks
+2025/09/07 19:14:42 INF MediaMTX v1.14.0
+2025/09/07 19:14:42 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 19:14:42 ERR listen tcp :1935: bind: address already in use
+2025/09/07 19:14:42 INF waiting for running hooks
+2025/09/07 19:15:43 INF MediaMTX v1.14.0
+2025/09/07 19:15:43 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 19:15:43 ERR listen tcp :1935: bind: address already in use
+2025/09/07 19:15:43 INF waiting for running hooks
+2025/09/07 19:16:43 INF MediaMTX v1.14.0
+2025/09/07 19:16:43 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 19:16:43 ERR listen tcp :1935: bind: address already in use
+2025/09/07 19:16:43 INF waiting for running hooks
+2025/09/07 19:17:43 INF MediaMTX v1.14.0
+2025/09/07 19:17:43 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 19:17:43 ERR listen tcp :1935: bind: address already in use
+2025/09/07 19:17:43 INF waiting for running hooks
+2025/09/07 19:18:44 INF MediaMTX v1.14.0
+2025/09/07 19:18:44 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 19:18:44 ERR listen tcp :1935: bind: address already in use
+2025/09/07 19:18:44 INF waiting for running hooks
+2025/09/07 19:19:44 INF MediaMTX v1.14.0
+2025/09/07 19:19:44 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 19:19:44 ERR listen tcp :1935: bind: address already in use
+2025/09/07 19:19:44 INF waiting for running hooks
+2025/09/07 19:20:45 INF MediaMTX v1.14.0
+2025/09/07 19:20:45 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 19:20:45 ERR listen tcp :1935: bind: address already in use
+2025/09/07 19:20:45 INF waiting for running hooks
+2025/09/07 19:21:45 INF MediaMTX v1.14.0
+2025/09/07 19:21:45 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 19:21:45 ERR listen tcp :1935: bind: address already in use
+2025/09/07 19:21:45 INF waiting for running hooks
+2025/09/07 19:22:46 INF MediaMTX v1.14.0
+2025/09/07 19:22:46 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 19:22:46 ERR listen tcp :1935: bind: address already in use
+2025/09/07 19:22:46 INF waiting for running hooks
+2025/09/07 19:23:46 INF MediaMTX v1.14.0
+2025/09/07 19:23:46 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 19:23:46 ERR listen tcp :1935: bind: address already in use
+2025/09/07 19:23:46 INF waiting for running hooks
+2025/09/07 19:24:46 INF MediaMTX v1.14.0
+2025/09/07 19:24:46 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 19:24:46 ERR listen tcp :1935: bind: address already in use
+2025/09/07 19:24:46 INF waiting for running hooks
+2025/09/07 19:25:47 INF MediaMTX v1.14.0
+2025/09/07 19:25:47 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 19:25:47 ERR listen tcp :1935: bind: address already in use
+2025/09/07 19:25:47 INF waiting for running hooks
+2025/09/07 19:26:47 INF MediaMTX v1.14.0
+2025/09/07 19:26:47 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 19:26:47 ERR listen tcp :1935: bind: address already in use
+2025/09/07 19:26:47 INF waiting for running hooks
+2025/09/07 19:27:48 INF MediaMTX v1.14.0
+2025/09/07 19:27:48 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 19:27:48 ERR listen tcp :1935: bind: address already in use
+2025/09/07 19:27:48 INF waiting for running hooks
+2025/09/07 19:28:48 INF MediaMTX v1.14.0
+2025/09/07 19:28:48 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 19:28:48 ERR listen tcp :1935: bind: address already in use
+2025/09/07 19:28:48 INF waiting for running hooks
+2025/09/07 19:29:49 INF MediaMTX v1.14.0
+2025/09/07 19:29:49 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 19:29:49 ERR listen tcp :1935: bind: address already in use
+2025/09/07 19:29:49 INF waiting for running hooks
+2025/09/07 19:30:49 INF MediaMTX v1.14.0
+2025/09/07 19:30:49 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 19:30:49 ERR listen tcp :1935: bind: address already in use
+2025/09/07 19:30:49 INF waiting for running hooks
+2025/09/07 19:31:49 INF MediaMTX v1.14.0
+2025/09/07 19:31:49 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 19:31:49 ERR listen tcp :1935: bind: address already in use
+2025/09/07 19:31:49 INF waiting for running hooks
+2025/09/07 19:32:50 INF MediaMTX v1.14.0
+2025/09/07 19:32:50 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 19:32:50 ERR listen tcp :1935: bind: address already in use
+2025/09/07 19:32:50 INF waiting for running hooks
+2025/09/07 19:33:50 INF MediaMTX v1.14.0
+2025/09/07 19:33:50 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 19:33:50 ERR listen tcp :1935: bind: address already in use
+2025/09/07 19:33:50 INF waiting for running hooks
+2025/09/07 19:34:51 INF MediaMTX v1.14.0
+2025/09/07 19:34:51 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 19:34:51 ERR listen tcp :1935: bind: address already in use
+2025/09/07 19:34:51 INF waiting for running hooks
+2025/09/07 19:35:51 INF MediaMTX v1.14.0
+2025/09/07 19:35:51 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 19:35:51 ERR listen tcp :1935: bind: address already in use
+2025/09/07 19:35:51 INF waiting for running hooks
+2025/09/07 19:36:52 INF MediaMTX v1.14.0
+2025/09/07 19:36:52 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 19:36:52 ERR listen tcp :1935: bind: address already in use
+2025/09/07 19:36:52 INF waiting for running hooks
+2025/09/07 19:37:52 INF MediaMTX v1.14.0
+2025/09/07 19:37:52 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 19:37:52 ERR listen tcp :1935: bind: address already in use
+2025/09/07 19:37:52 INF waiting for running hooks
+2025/09/07 19:38:52 INF MediaMTX v1.14.0
+2025/09/07 19:38:52 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 19:38:52 ERR listen tcp :1935: bind: address already in use
+2025/09/07 19:38:52 INF waiting for running hooks
+2025/09/07 19:39:53 INF MediaMTX v1.14.0
+2025/09/07 19:39:53 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 19:39:53 ERR listen tcp :1935: bind: address already in use
+2025/09/07 19:39:53 INF waiting for running hooks
+2025/09/07 19:40:53 INF MediaMTX v1.14.0
+2025/09/07 19:40:53 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 19:40:53 ERR listen tcp :1935: bind: address already in use
+2025/09/07 19:40:53 INF waiting for running hooks
+2025/09/07 19:41:54 INF MediaMTX v1.14.0
+2025/09/07 19:41:54 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 19:41:54 ERR listen tcp :1935: bind: address already in use
+2025/09/07 19:41:54 INF waiting for running hooks
+2025/09/07 19:42:54 INF MediaMTX v1.14.0
+2025/09/07 19:42:54 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 19:42:54 ERR listen tcp :1935: bind: address already in use
+2025/09/07 19:42:54 INF waiting for running hooks
+2025/09/07 19:43:55 INF MediaMTX v1.14.0
+2025/09/07 19:43:55 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 19:43:55 ERR listen tcp :1935: bind: address already in use
+2025/09/07 19:43:55 INF waiting for running hooks
+2025/09/07 19:44:55 INF MediaMTX v1.14.0
+2025/09/07 19:44:55 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 19:44:55 ERR listen tcp :1935: bind: address already in use
+2025/09/07 19:44:55 INF waiting for running hooks
+2025/09/07 19:45:55 INF MediaMTX v1.14.0
+2025/09/07 19:45:55 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 19:45:55 ERR listen tcp :1935: bind: address already in use
+2025/09/07 19:45:55 INF waiting for running hooks
+2025/09/07 19:46:56 INF MediaMTX v1.14.0
+2025/09/07 19:46:56 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 19:46:56 ERR listen tcp :1935: bind: address already in use
+2025/09/07 19:46:56 INF waiting for running hooks
+2025/09/07 19:47:56 INF MediaMTX v1.14.0
+2025/09/07 19:47:56 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 19:47:56 ERR listen tcp :1935: bind: address already in use
+2025/09/07 19:47:56 INF waiting for running hooks
+2025/09/07 19:48:57 INF MediaMTX v1.14.0
+2025/09/07 19:48:57 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 19:48:57 ERR listen tcp :1935: bind: address already in use
+2025/09/07 19:48:57 INF waiting for running hooks
+2025/09/07 19:49:57 INF MediaMTX v1.14.0
+2025/09/07 19:49:57 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 19:49:57 ERR listen tcp :1935: bind: address already in use
+2025/09/07 19:49:57 INF waiting for running hooks
+2025/09/07 19:50:58 INF MediaMTX v1.14.0
+2025/09/07 19:50:58 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 19:50:58 ERR listen tcp :1935: bind: address already in use
+2025/09/07 19:50:58 INF waiting for running hooks
+2025/09/07 19:51:58 INF MediaMTX v1.14.0
+2025/09/07 19:51:58 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 19:51:58 ERR listen tcp :1935: bind: address already in use
+2025/09/07 19:51:58 INF waiting for running hooks
+2025/09/07 19:52:58 INF MediaMTX v1.14.0
+2025/09/07 19:52:58 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 19:52:58 ERR listen tcp :1935: bind: address already in use
+2025/09/07 19:52:58 INF waiting for running hooks
+2025/09/07 19:53:59 INF MediaMTX v1.14.0
+2025/09/07 19:53:59 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 19:53:59 ERR listen tcp :1935: bind: address already in use
+2025/09/07 19:53:59 INF waiting for running hooks
+2025/09/07 19:54:59 INF MediaMTX v1.14.0
+2025/09/07 19:54:59 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 19:54:59 ERR listen tcp :1935: bind: address already in use
+2025/09/07 19:54:59 INF waiting for running hooks
+2025/09/07 19:56:00 INF MediaMTX v1.14.0
+2025/09/07 19:56:00 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 19:56:00 ERR listen tcp :1935: bind: address already in use
+2025/09/07 19:56:00 INF waiting for running hooks
+2025/09/07 19:57:00 INF MediaMTX v1.14.0
+2025/09/07 19:57:00 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 19:57:00 ERR listen tcp :1935: bind: address already in use
+2025/09/07 19:57:00 INF waiting for running hooks
+2025/09/07 19:58:00 INF MediaMTX v1.14.0
+2025/09/07 19:58:00 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 19:58:00 ERR listen tcp :1935: bind: address already in use
+2025/09/07 19:58:00 INF waiting for running hooks
+2025/09/07 19:59:01 INF MediaMTX v1.14.0
+2025/09/07 19:59:01 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 19:59:01 ERR listen tcp :1935: bind: address already in use
+2025/09/07 19:59:01 INF waiting for running hooks
+2025/09/07 20:00:01 INF MediaMTX v1.14.0
+2025/09/07 20:00:01 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:00:01 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:00:01 INF waiting for running hooks
+2025/09/07 20:01:02 INF MediaMTX v1.14.0
+2025/09/07 20:01:02 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:01:02 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:01:02 INF waiting for running hooks
+2025/09/07 20:02:02 INF MediaMTX v1.14.0
+2025/09/07 20:02:02 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:02:02 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:02:02 INF waiting for running hooks
+2025/09/07 20:03:03 INF MediaMTX v1.14.0
+2025/09/07 20:03:03 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:03:03 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:03:03 INF waiting for running hooks
+2025/09/07 20:04:03 INF MediaMTX v1.14.0
+2025/09/07 20:04:03 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:04:03 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:04:03 INF waiting for running hooks
+2025/09/07 20:05:03 INF MediaMTX v1.14.0
+2025/09/07 20:05:03 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:05:03 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:05:03 INF waiting for running hooks
+2025/09/07 20:06:04 INF MediaMTX v1.14.0
+2025/09/07 20:06:04 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:06:04 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:06:04 INF waiting for running hooks
+2025/09/07 20:07:04 INF MediaMTX v1.14.0
+2025/09/07 20:07:04 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:07:04 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:07:04 INF waiting for running hooks
+2025/09/07 20:08:05 INF MediaMTX v1.14.0
+2025/09/07 20:08:05 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:08:05 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:08:05 INF waiting for running hooks
+2025/09/07 20:09:05 INF MediaMTX v1.14.0
+2025/09/07 20:09:05 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:09:05 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:09:05 INF waiting for running hooks
+2025/09/07 20:10:06 INF MediaMTX v1.14.0
+2025/09/07 20:10:06 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:10:06 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:10:06 INF waiting for running hooks
+2025/09/07 20:11:06 INF MediaMTX v1.14.0
+2025/09/07 20:11:06 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:11:06 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:11:06 INF waiting for running hooks
+2025/09/07 20:12:07 INF MediaMTX v1.14.0
+2025/09/07 20:12:07 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:12:07 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:12:07 INF waiting for running hooks
+2025/09/07 20:13:07 INF MediaMTX v1.14.0
+2025/09/07 20:13:07 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:13:07 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:13:07 INF waiting for running hooks
+2025/09/07 20:14:07 INF MediaMTX v1.14.0
+2025/09/07 20:14:07 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:14:07 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:14:07 INF waiting for running hooks
+2025/09/07 20:15:08 INF MediaMTX v1.14.0
+2025/09/07 20:15:08 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:15:08 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:15:08 INF waiting for running hooks
+2025/09/07 20:16:08 INF MediaMTX v1.14.0
+2025/09/07 20:16:08 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:16:08 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:16:08 INF waiting for running hooks
+2025/09/07 20:17:09 INF MediaMTX v1.14.0
+2025/09/07 20:17:09 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:17:09 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:17:09 INF waiting for running hooks
+2025/09/07 20:18:09 INF MediaMTX v1.14.0
+2025/09/07 20:18:09 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:18:09 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:18:09 INF waiting for running hooks
+2025/09/07 20:19:10 INF MediaMTX v1.14.0
+2025/09/07 20:19:10 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:19:10 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:19:10 INF waiting for running hooks
+2025/09/07 20:20:10 INF MediaMTX v1.14.0
+2025/09/07 20:20:10 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:20:10 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:20:10 INF waiting for running hooks
+2025/09/07 20:21:10 INF MediaMTX v1.14.0
+2025/09/07 20:21:10 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:21:10 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:21:10 INF waiting for running hooks
+2025/09/07 20:22:11 INF MediaMTX v1.14.0
+2025/09/07 20:22:11 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:22:11 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:22:11 INF waiting for running hooks
+2025/09/07 20:23:11 INF MediaMTX v1.14.0
+2025/09/07 20:23:11 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:23:11 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:23:11 INF waiting for running hooks
+2025/09/07 20:24:12 INF MediaMTX v1.14.0
+2025/09/07 20:24:12 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:24:12 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:24:12 INF waiting for running hooks
+2025/09/07 20:25:12 INF MediaMTX v1.14.0
+2025/09/07 20:25:12 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:25:12 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:25:12 INF waiting for running hooks
+2025/09/07 20:26:12 INF MediaMTX v1.14.0
+2025/09/07 20:26:12 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:26:12 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:26:12 INF waiting for running hooks
+2025/09/07 20:27:13 INF MediaMTX v1.14.0
+2025/09/07 20:27:13 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:27:13 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:27:13 INF waiting for running hooks
+2025/09/07 20:28:13 INF MediaMTX v1.14.0
+2025/09/07 20:28:13 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:28:13 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:28:13 INF waiting for running hooks
+2025/09/07 20:29:14 INF MediaMTX v1.14.0
+2025/09/07 20:29:14 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:29:14 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:29:14 INF waiting for running hooks
+2025/09/07 20:30:14 INF MediaMTX v1.14.0
+2025/09/07 20:30:14 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:30:14 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:30:14 INF waiting for running hooks
+2025/09/07 20:31:15 INF MediaMTX v1.14.0
+2025/09/07 20:31:15 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:31:15 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:31:15 INF waiting for running hooks
+2025/09/07 20:32:15 INF MediaMTX v1.14.0
+2025/09/07 20:32:15 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:32:15 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:32:15 INF waiting for running hooks
+2025/09/07 20:33:15 INF MediaMTX v1.14.0
+2025/09/07 20:33:15 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:33:15 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:33:15 INF waiting for running hooks
+2025/09/07 20:34:16 INF MediaMTX v1.14.0
+2025/09/07 20:34:16 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:34:16 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:34:16 INF waiting for running hooks
+2025/09/07 20:35:16 INF MediaMTX v1.14.0
+2025/09/07 20:35:16 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:35:16 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:35:16 INF waiting for running hooks
+2025/09/07 20:36:17 INF MediaMTX v1.14.0
+2025/09/07 20:36:17 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:36:17 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:36:17 INF waiting for running hooks
+2025/09/07 20:37:17 INF MediaMTX v1.14.0
+2025/09/07 20:37:17 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:37:17 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:37:17 INF waiting for running hooks
+2025/09/07 20:38:18 INF MediaMTX v1.14.0
+2025/09/07 20:38:18 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:38:18 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:38:18 INF waiting for running hooks
+2025/09/07 20:39:18 INF MediaMTX v1.14.0
+2025/09/07 20:39:18 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:39:18 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:39:18 INF waiting for running hooks
+2025/09/07 20:40:18 INF MediaMTX v1.14.0
+2025/09/07 20:40:18 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:40:18 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:40:18 INF waiting for running hooks
+2025/09/07 20:41:19 INF MediaMTX v1.14.0
+2025/09/07 20:41:19 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:41:19 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:41:19 INF waiting for running hooks
+2025/09/07 20:42:19 INF MediaMTX v1.14.0
+2025/09/07 20:42:19 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:42:19 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:42:19 INF waiting for running hooks
+2025/09/07 20:43:20 INF MediaMTX v1.14.0
+2025/09/07 20:43:20 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:43:20 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:43:20 INF waiting for running hooks
+2025/09/07 20:44:20 INF MediaMTX v1.14.0
+2025/09/07 20:44:20 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:44:20 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:44:20 INF waiting for running hooks
+2025/09/07 20:45:21 INF MediaMTX v1.14.0
+2025/09/07 20:45:21 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:45:21 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:45:21 INF waiting for running hooks
+2025/09/07 20:46:21 INF MediaMTX v1.14.0
+2025/09/07 20:46:21 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:46:21 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:46:21 INF waiting for running hooks
+2025/09/07 20:47:21 INF MediaMTX v1.14.0
+2025/09/07 20:47:21 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:47:21 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:47:21 INF waiting for running hooks
+2025/09/07 20:48:22 INF MediaMTX v1.14.0
+2025/09/07 20:48:22 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:48:22 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:48:22 INF waiting for running hooks
+2025/09/07 20:49:22 INF MediaMTX v1.14.0
+2025/09/07 20:49:22 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:49:22 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:49:22 INF waiting for running hooks
+2025/09/07 20:50:23 INF MediaMTX v1.14.0
+2025/09/07 20:50:23 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:50:23 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:50:23 INF waiting for running hooks
+2025/09/07 20:51:23 INF MediaMTX v1.14.0
+2025/09/07 20:51:23 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:51:23 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:51:23 INF waiting for running hooks
+2025/09/07 20:52:23 INF MediaMTX v1.14.0
+2025/09/07 20:52:23 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:52:23 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:52:23 INF waiting for running hooks
+2025/09/07 20:53:24 INF MediaMTX v1.14.0
+2025/09/07 20:53:24 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:53:24 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:53:24 INF waiting for running hooks
+2025/09/07 20:53:43 INF MediaMTX v1.14.0
+2025/09/07 20:53:43 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:53:43 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:53:43 INF waiting for running hooks
+2025/09/07 20:53:43 INF MediaMTX v1.14.0
+2025/09/07 20:53:43 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:53:43 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:53:43 INF waiting for running hooks
+2025/09/07 20:53:44 INF MediaMTX v1.14.0
+2025/09/07 20:53:44 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:53:44 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:53:44 INF waiting for running hooks
+2025/09/07 20:53:45 INF MediaMTX v1.14.0
+2025/09/07 20:53:45 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:53:45 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:53:45 INF waiting for running hooks
+2025/09/07 20:53:46 INF MediaMTX v1.14.0
+2025/09/07 20:53:46 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:53:46 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:53:46 INF waiting for running hooks
+2025/09/07 20:53:48 INF MediaMTX v1.14.0
+2025/09/07 20:53:48 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:53:48 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:53:48 INF waiting for running hooks
+2025/09/07 20:53:52 INF MediaMTX v1.14.0
+2025/09/07 20:53:52 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:53:52 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:53:52 INF waiting for running hooks
+2025/09/07 20:53:58 INF MediaMTX v1.14.0
+2025/09/07 20:53:58 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:53:58 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:53:58 INF waiting for running hooks
+2025/09/07 20:54:12 INF MediaMTX v1.14.0
+2025/09/07 20:54:12 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:54:12 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:54:12 INF waiting for running hooks
+2025/09/07 20:54:38 INF MediaMTX v1.14.0
+2025/09/07 20:54:38 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:54:38 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:54:38 INF waiting for running hooks
+2025/09/07 20:55:29 INF MediaMTX v1.14.0
+2025/09/07 20:55:29 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:55:29 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:55:29 INF waiting for running hooks
+2025/09/07 20:56:30 INF MediaMTX v1.14.0
+2025/09/07 20:56:30 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:56:30 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:56:30 INF waiting for running hooks
+2025/09/07 20:57:30 INF MediaMTX v1.14.0
+2025/09/07 20:57:30 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 20:57:30 ERR listen tcp :1935: bind: address already in use
+2025/09/07 20:57:30 INF waiting for running hooks
+2025/09/07 21:00:37 INF MediaMTX v1.14.0
+2025/09/07 21:00:37 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 21:00:37 INF [RTMP] listener opened on :1935
+2025/09/07 21:00:37 INF [SRT] listener opened on :8890 (UDP)
+2025/09/07 21:20:14 INF MediaMTX v1.14.0
+2025/09/07 21:20:14 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 21:20:14 INF [RTMP] listener opened on :1935
+2025/09/07 21:20:14 INF [SRT] listener opened on :8890 (UDP)
+2025/09/07 22:00:41 INF MediaMTX v1.14.0
+2025/09/07 22:00:41 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 22:00:41 INF [RTMP] listener opened on :1935
+2025/09/07 22:00:41 INF [SRT] listener opened on :8890 (UDP)
+2025/09/07 22:23:17 INF MediaMTX v1.14.0
+2025/09/07 22:23:17 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 22:23:17 INF [RTMP] listener opened on :1935
+2025/09/07 22:23:17 INF [SRT] listener opened on :8890 (UDP)
+2025/09/07 22:24:11 INF MediaMTX v1.14.0
+2025/09/07 22:24:11 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 22:24:11 INF [RTMP] listener opened on :1935
+2025/09/07 22:24:11 INF [SRT] listener opened on :8890 (UDP)
+2025/09/07 22:28:01 INF MediaMTX v1.14.0
+2025/09/07 22:28:01 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 22:28:01 INF [RTMP] listener opened on :1935
+2025/09/07 22:28:01 INF [SRT] listener opened on :8890 (UDP)
+2025/09/07 22:31:06 INF MediaMTX v1.14.0
+2025/09/07 22:31:06 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 22:31:06 INF [RTMP] listener opened on :1935
+2025/09/07 22:31:06 INF [SRT] listener opened on :8890 (UDP)
+2025/09/07 22:39:00 INF MediaMTX v1.14.0
+2025/09/07 22:39:00 INF configuration loaded from /etc/mediamtx.yml
+2025/09/07 22:39:00 INF [RTMP] listener opened on :1935
+2025/09/07 22:39:00 INF [SRT] listener opened on :8890 (UDP)
+2025/09/08 06:32:36 INF MediaMTX v1.14.0
+2025/09/08 06:32:36 INF configuration loaded from /etc/mediamtx.yml
+2025/09/08 06:32:36 INF [RTMP] listener opened on :1935
+2025/09/08 06:32:36 INF [SRT] listener opened on :8890 (UDP)
+2025/09/08 06:57:09 INF MediaMTX v1.14.0
+2025/09/08 06:57:09 INF configuration loaded from /etc/mediamtx.yml
+2025/09/08 06:57:09 INF [RTMP] listener opened on :1935
+2025/09/08 06:57:09 INF [SRT] listener opened on :8890 (UDP)

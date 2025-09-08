@@ -1,26 +1,45 @@
 source:
-  mode: test                  # rtmp | uvc | test
+  mode: test
   rtmp_url: "rtmp://127.0.0.1:1935/live/stream"
   uvc_video: "/dev/video0"
   uvc_audio: "hw:1,0"
 
 encode:
-  video_bitrate: "6000k"
+  video_bitrate: "16000k"
   audio_bitrate: "128k"
   framerate: 25
   gop_seconds: 2
 
 rist:
   profile: 1
-  buffer_ms: 1200
+  buffer_ms: 2200
   aes: 128
   secret: "pass123"
   base_udp_port: 10000
-  peers:                        # 🔴 РАЗНЫЕ ПОРТЫ на Mist для каждого пути
-    - "rist://83.222.26.3:8200?weight=5"
+  # ⬇️ вместо peers — режим paths: один и тот же host:port на всех путях
+  peers:
+    - "rist://83.222.26.3:8200?weight=0"
+#    - "rist://83.222.26.3:8200?weight=5"
+#    - "rist://83.222.26.3:8200?weight=5"
+#    - "rist://83.222.26.3:8200?weight=5"
 
 logging:
   to_file: true
   dir: "/var/log/rist"
   verbose: 3
   stats_ms: 0
+
+bonding:
+  enabled: true
+  iptables_chain: RIST_MARK_OUT
+  interfaces:
+#    - { name: modem1, table: 101, mark: 257, priority: 1010 } # 0x101
+    - { name: modem2, table: 102, mark: 258, priority: 1020 } # 0x102
+#    - { name: modem3, table: 103, mark: 259, priority: 1030 } # 0x103
+#    - { name: modem4, table: 104, mark: 260, priority: 1040 } # 0x104
+  gateways:
+#    modem1: 192.168.8.1
+    modem2: 192.168.14.1
+#    modem3: 192.168.38.1
+#    modem4: 192.168.11.1
+  
