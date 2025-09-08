@@ -1,0 +1,182 @@
+1757318988.878303|0.0|[INFO] Starting ristsender version: 30 libRIST library: 1a5013b API version: 4.6.0
+1757318988.878358|0.0|[INFO] Starting in Main Profile Mode
+1757320486.963228|0.0|[INFO] Starting ristsender version: 30 libRIST library: 1a5013b API version: 4.6.0
+1757320486.963272|0.0|[INFO] Starting in Main Profile Mode
+1757320735.468652|0.0|[INFO] Starting ristsender version: 30 libRIST library: 1a5013b API version: 4.6.0
+1757320735.468727|0.0|[INFO] Starting in Main Profile Mode
+1757321125.712023|0.140149373001744|[ERROR] Send failed: errno=101, reason=Network is unreachable, ret=-1, socket=3, retries=1
+1757321125.712048|0.140149373001744|[ERROR] 	Send failed: errno=9, ret=-1, socket=3
+1757321125.712056|0.140149373001744|[ERROR] 	Error on transmission sendto, ret=-1 to 83.222.26.3:8200/32768, seq #0, 72 bytes
+1757321125.813321|0.140149373001744|[ERROR] Send failed: errno=101, reason=Network is unreachable, ret=-1, socket=3, retries=1
+1757321125.813338|0.140149373001744|[ERROR] 	Send failed: errno=9, ret=-1, socket=3
+1757321125.813345|0.140149373001744|[ERROR] 	Error on transmission sendto, ret=-1 to 83.222.26.3:8200/32768, seq #0, 72 bytes
+1757321125.914693|0.140149373001744|[ERROR] Send failed: errno=101, reason=Network is unreachable, ret=-1, socket=3, retries=1
+1757321125.914729|0.140149373001744|[ERROR] 	Send failed: errno=9, ret=-1, socket=3
+1757321125.914740|0.140149373001744|[ERROR] 	Error on transmission sendto, ret=-1 to 83.222.26.3:8200/32768, seq #0, 72 bytes
+1757321126.016057|0.140149373001744|[ERROR] Send failed: errno=101, reason=Network is unreachable, ret=-1, socket=3, retries=1
+1757321126.016091|0.140149373001744|[ERROR] 	Send failed: errno=9, ret=-1, socket=3
+1757321126.016099|0.140149373001744|[ERROR] 	Error on transmission sendto, ret=-1 to 83.222.26.3:8200/32768, seq #0, 72 bytes
+1757321126.118839|0.140149373001744|[ERROR] Send failed: errno=101, reason=Network is unreachable, ret=-1, socket=3, retries=1
+1757321126.118857|0.140149373001744|[ERROR] 	Send failed: errno=9, ret=-1, socket=3
+1757321126.118866|0.140149373001744|[ERROR] 	Error on transmission sendto, ret=-1 to 83.222.26.3:8200/32768, seq #0, 72 bytes
+1757321126.222491|0.140149373001744|[ERROR] Send failed: errno=101, reason=Network is unreachable, ret=-1, socket=3, retries=1
+1757321126.222522|0.140149373001744|[ERROR] 	Send failed: errno=9, ret=-1, socket=3
+1757321126.222536|0.140149373001744|[ERROR] 	Error on transmission sendto, ret=-1 to 83.222.26.3:8200/32768, seq #0, 72 bytes
+1757321126.325826|0.140149373001744|[ERROR] Send failed: errno=101, reason=Network is unreachable, ret=-1, socket=3, retries=1
+1757321126.325878|0.140149373001744|[ERROR] 	Send failed: errno=9, ret=-1, socket=3
+1757321126.325892|0.140149373001744|[ERROR] 	Error on transmission sendto, ret=-1 to 83.222.26.3:8200/32768, seq #0, 72 bytes
+1757321126.430482|0.140149373001744|[ERROR] Send failed: errno=101, reason=Network is unreachable, ret=-1, socket=3, retries=1
+1757321126.430512|0.140149373001744|[ERROR] 	Send failed: errno=9, ret=-1, socket=3
+1757321126.430521|0.140149373001744|[ERROR] 	Error on transmission sendto, ret=-1 to 83.222.26.3:8200/32768, seq #0, 72 bytes
+1757321126.460937|0.140149373001744|[ERROR] Send failed: errno=101, reason=Network is unreachable, ret=-1, socket=3, retries=1
+1757321126.531872|0.140149373001744|[ERROR] Send failed: errno=101, reason=Network is unreachable, ret=-1, socket=3, retries=1
+1757321126.531886|0.140149373001744|[ERROR] 	Send failed: errno=9, ret=-1, socket=3
+1757321126.531890|0.140149373001744|[ERROR] 	Error on transmission sendto, ret=-1 to 83.222.26.3:8200/32768, seq #0, 72 bytes
+1757321126.633086|0.140149373001744|[ERROR] Send failed: errno=101, reason=Network is unreachable, ret=-1, socket=3, retries=1
+1757321126.633104|0.140149373001744|[ERROR] 	Send failed: errno=9, ret=-1, socket=3
+1757321126.633107|0.140149373001744|[ERROR] 	Error on transmission sendto, ret=-1 to 83.222.26.3:8200/32768, seq #0, 72 bytes
+1757321126.734280|0.140149373001744|[ERROR] Send failed: errno=101, reason=Network is unreachable, ret=-1, socket=3, retries=1
+1757321126.734314|0.140149373001744|[ERROR] 	Send failed: errno=9, ret=-1, socket=3
+1757321126.734327|0.140149373001744|[ERROR] 	Error on transmission sendto, ret=-1 to 83.222.26.3:8200/32768, seq #0, 72 bytes
+1757321126.835542|0.140149373001744|[ERROR] Send failed: errno=101, reason=Network is unreachable, ret=-1, socket=3, retries=1
+1757321126.835553|0.140149373001744|[ERROR] 	Send failed: errno=9, ret=-1, socket=3
+1757321126.835557|0.140149373001744|[ERROR] 	Error on transmission sendto, ret=-1 to 83.222.26.3:8200/32768, seq #0, 72 bytes
+1757321126.936797|0.140149373001744|[ERROR] Send failed: errno=101, reason=Network is unreachable, ret=-1, socket=3, retries=1
+1757321126.936816|0.140149373001744|[ERROR] 	Send failed: errno=9, ret=-1, socket=3
+1757321126.936824|0.140149373001744|[ERROR] 	Error on transmission sendto, ret=-1 to 83.222.26.3:8200/32768, seq #0, 72 bytes
+1757321127.039459|0.140149373001744|[ERROR] Send failed: errno=101, reason=Network is unreachable, ret=-1, socket=3, retries=1
+1757321127.039476|0.140149373001744|[ERROR] 	Send failed: errno=9, ret=-1, socket=3
+1757321127.039479|0.140149373001744|[ERROR] 	Error on transmission sendto, ret=-1 to 83.222.26.3:8200/32768, seq #0, 72 bytes
+1757321127.140671|0.140149373001744|[ERROR] Send failed: errno=101, reason=Network is unreachable, ret=-1, socket=3, retries=1
+1757321127.140696|0.140149373001744|[ERROR] 	Send failed: errno=9, ret=-1, socket=3
+1757321127.140705|0.140149373001744|[ERROR] 	Error on transmission sendto, ret=-1 to 83.222.26.3:8200/32768, seq #0, 72 bytes
+1757321127.242095|0.140149373001744|[ERROR] Send failed: errno=101, reason=Network is unreachable, ret=-1, socket=3, retries=1
+1757321127.242122|0.140149373001744|[ERROR] 	Send failed: errno=9, ret=-1, socket=3
+1757321127.242130|0.140149373001744|[ERROR] 	Error on transmission sendto, ret=-1 to 83.222.26.3:8200/32768, seq #0, 72 bytes
+1757321127.345963|0.140149373001744|[ERROR] Send failed: errno=101, reason=Network is unreachable, ret=-1, socket=3, retries=1
+1757321127.346001|0.140149373001744|[ERROR] 	Send failed: errno=9, ret=-1, socket=3
+1757321127.346008|0.140149373001744|[ERROR] 	Error on transmission sendto, ret=-1 to 83.222.26.3:8200/32768, seq #0, 72 bytes
+1757321127.446627|0.140149373001744|[ERROR] Send failed: errno=101, reason=Network is unreachable, ret=-1, socket=3, retries=1
+1757321127.446704|0.140149373001744|[ERROR] 	Send failed: errno=9, ret=-1, socket=3
+1757321127.446718|0.140149373001744|[ERROR] 	Error on transmission sendto, ret=-1 to 83.222.26.3:8200/32768, seq #0, 72 bytes
+1757321127.462467|0.140149373001744|[ERROR] Send failed: errno=101, reason=Network is unreachable, ret=-1, socket=3, retries=1
+1757321127.550684|0.140149373001744|[ERROR] Send failed: errno=101, reason=Network is unreachable, ret=-1, socket=3, retries=1
+1757321127.550732|0.140149373001744|[ERROR] 	Send failed: errno=9, ret=-1, socket=3
+1757321127.550843|0.140149373001744|[ERROR] 	Error on transmission sendto, ret=-1 to 83.222.26.3:8200/32768, seq #0, 72 bytes
+1757321127.654469|0.140149373001744|[ERROR] Send failed: errno=101, reason=Network is unreachable, ret=-1, socket=3, retries=1
+1757321127.654514|0.140149373001744|[ERROR] 	Send failed: errno=9, ret=-1, socket=3
+1757321127.654527|0.140149373001744|[ERROR] 	Error on transmission sendto, ret=-1 to 83.222.26.3:8200/32768, seq #0, 72 bytes
+1757321127.758738|0.140149373001744|[ERROR] Send failed: errno=101, reason=Network is unreachable, ret=-1, socket=3, retries=1
+1757321127.758765|0.140149373001744|[ERROR] 	Send failed: errno=9, ret=-1, socket=3
+1757321127.758774|0.140149373001744|[ERROR] 	Error on transmission sendto, ret=-1 to 83.222.26.3:8200/32768, seq #0, 72 bytes
+1757321127.862050|0.140149373001744|[ERROR] Send failed: errno=101, reason=Network is unreachable, ret=-1, socket=3, retries=1
+1757321127.862095|0.140149373001744|[ERROR] 	Send failed: errno=9, ret=-1, socket=3
+1757321127.862108|0.140149373001744|[ERROR] 	Error on transmission sendto, ret=-1 to 83.222.26.3:8200/32768, seq #0, 72 bytes
+1757321127.966550|0.140149373001744|[ERROR] Send failed: errno=101, reason=Network is unreachable, ret=-1, socket=3, retries=1
+1757321127.966607|0.140149373001744|[ERROR] 	Send failed: errno=9, ret=-1, socket=3
+1757321127.966632|0.140149373001744|[ERROR] 	Error on transmission sendto, ret=-1 to 83.222.26.3:8200/32768, seq #0, 72 bytes
+1757321128.070693|0.140149373001744|[ERROR] Send failed: errno=101, reason=Network is unreachable, ret=-1, socket=3, retries=1
+1757321128.070718|0.140149373001744|[ERROR] 	Send failed: errno=9, ret=-1, socket=3
+1757321128.070721|0.140149373001744|[ERROR] 	Error on transmission sendto, ret=-1 to 83.222.26.3:8200/32768, seq #0, 72 bytes
+1757321128.175623|0.140149373001744|[ERROR] Send failed: errno=101, reason=Network is unreachable, ret=-1, socket=3, retries=1
+1757321128.175688|0.140149373001744|[ERROR] 	Send failed: errno=9, ret=-1, socket=3
+1757321128.175698|0.140149373001744|[ERROR] 	Error on transmission sendto, ret=-1 to 83.222.26.3:8200/32768, seq #0, 72 bytes
+1757321128.275899|0.140149373001744|[ERROR] Send failed: errno=101, reason=Network is unreachable, ret=-1, socket=3, retries=1
+1757321128.275998|0.140149373001744|[ERROR] 	Send failed: errno=9, ret=-1, socket=3
+1757321128.276007|0.140149373001744|[ERROR] 	Error on transmission sendto, ret=-1 to 83.222.26.3:8200/32768, seq #0, 72 bytes
+1757321128.376836|0.140149373001744|[ERROR] Send failed: errno=101, reason=Network is unreachable, ret=-1, socket=3, retries=1
+1757321128.376866|0.140149373001744|[ERROR] 	Send failed: errno=9, ret=-1, socket=3
+1757321128.376875|0.140149373001744|[ERROR] 	Error on transmission sendto, ret=-1 to 83.222.26.3:8200/32768, seq #0, 72 bytes
+1757321128.465437|0.140149373001744|[ERROR] Send failed: errno=101, reason=Network is unreachable, ret=-1, socket=3, retries=1
+1757321128.480810|0.140149373001744|[ERROR] Send failed: errno=101, reason=Network is unreachable, ret=-1, socket=3, retries=1
+1757321128.480849|0.140149373001744|[ERROR] 	Send failed: errno=9, ret=-1, socket=3
+1757321128.480863|0.140149373001744|[ERROR] 	Error on transmission sendto, ret=-1 to 83.222.26.3:8200/32768, seq #0, 72 bytes
+1757321128.581810|0.140149373001744|[ERROR] Send failed: errno=101, reason=Network is unreachable, ret=-1, socket=3, retries=1
+1757321128.581830|0.140149373001744|[ERROR] 	Send failed: errno=9, ret=-1, socket=3
+1757321128.581834|0.140149373001744|[ERROR] 	Error on transmission sendto, ret=-1 to 83.222.26.3:8200/32768, seq #0, 72 bytes
+1757321128.685699|0.140149373001744|[ERROR] Send failed: errno=101, reason=Network is unreachable, ret=-1, socket=3, retries=1
+1757321128.685745|0.140149373001744|[ERROR] 	Send failed: errno=9, ret=-1, socket=3
+1757321128.685759|0.140149373001744|[ERROR] 	Error on transmission sendto, ret=-1 to 83.222.26.3:8200/32768, seq #0, 72 bytes
+1757321128.788620|0.140149373001744|[ERROR] Send failed: errno=101, reason=Network is unreachable, ret=-1, socket=3, retries=1
+1757321128.788641|0.140149373001744|[ERROR] 	Send failed: errno=9, ret=-1, socket=3
+1757321128.788662|0.140149373001744|[ERROR] 	Error on transmission sendto, ret=-1 to 83.222.26.3:8200/32768, seq #0, 72 bytes
+1757321128.890372|0.140149373001744|[ERROR] Send failed: errno=101, reason=Network is unreachable, ret=-1, socket=3, retries=1
+1757321128.890410|0.140149373001744|[ERROR] 	Send failed: errno=9, ret=-1, socket=3
+1757321128.890425|0.140149373001744|[ERROR] 	Error on transmission sendto, ret=-1 to 83.222.26.3:8200/32768, seq #0, 72 bytes
+1757321128.994690|0.140149373001744|[ERROR] Send failed: errno=101, reason=Network is unreachable, ret=-1, socket=3, retries=1
+1757321128.994720|0.140149373001744|[ERROR] 	Send failed: errno=9, ret=-1, socket=3
+1757321128.994730|0.140149373001744|[ERROR] 	Error on transmission sendto, ret=-1 to 83.222.26.3:8200/32768, seq #0, 72 bytes
+1757321129.098756|0.140149373001744|[ERROR] Send failed: errno=101, reason=Network is unreachable, ret=-1, socket=3, retries=1
+1757321129.098800|0.140149373001744|[ERROR] 	Send failed: errno=9, ret=-1, socket=3
+1757321129.098814|0.140149373001744|[ERROR] 	Error on transmission sendto, ret=-1 to 83.222.26.3:8200/32768, seq #0, 72 bytes
+1757321129.199390|0.140149373001744|[ERROR] Send failed: errno=101, reason=Network is unreachable, ret=-1, socket=3, retries=1
+1757321129.199427|0.140149373001744|[ERROR] 	Send failed: errno=9, ret=-1, socket=3
+1757321129.199437|0.140149373001744|[ERROR] 	Error on transmission sendto, ret=-1 to 83.222.26.3:8200/32768, seq #0, 72 bytes
+1757321129.304455|0.140149373001744|[ERROR] Send failed: errno=101, reason=Network is unreachable, ret=-1, socket=3, retries=1
+1757321129.304517|0.140149373001744|[ERROR] 	Send failed: errno=9, ret=-1, socket=3
+1757321129.304531|0.140149373001744|[ERROR] 	Error on transmission sendto, ret=-1 to 83.222.26.3:8200/32768, seq #0, 72 bytes
+1757321129.408633|0.140149373001744|[ERROR] Send failed: errno=101, reason=Network is unreachable, ret=-1, socket=3, retries=1
+1757321129.408756|0.140149373001744|[ERROR] 	Send failed: errno=9, ret=-1, socket=3
+1757321129.408782|0.140149373001744|[ERROR] 	Error on transmission sendto, ret=-1 to 83.222.26.3:8200/32768, seq #0, 72 bytes
+1757321129.466230|0.140149373001744|[ERROR] Send failed: errno=101, reason=Network is unreachable, ret=-1, socket=3, retries=1
+1757321129.512728|0.140149373001744|[ERROR] Send failed: errno=101, reason=Network is unreachable, ret=-1, socket=3, retries=1
+1757321129.512872|0.140149373001744|[ERROR] 	Send failed: errno=9, ret=-1, socket=3
+1757321129.512887|0.140149373001744|[ERROR] 	Error on transmission sendto, ret=-1 to 83.222.26.3:8200/32768, seq #0, 72 bytes
+1757321129.615409|0.140149373001744|[ERROR] Send failed: errno=101, reason=Network is unreachable, ret=-1, socket=3, retries=1
+1757321129.615455|0.140149373001744|[ERROR] 	Send failed: errno=9, ret=-1, socket=3
+1757321129.615468|0.140149373001744|[ERROR] 	Error on transmission sendto, ret=-1 to 83.222.26.3:8200/32768, seq #0, 72 bytes
+1757321129.716337|0.140149373001744|[ERROR] Send failed: errno=101, reason=Network is unreachable, ret=-1, socket=3, retries=1
+1757321129.716366|0.140149373001744|[ERROR] 	Send failed: errno=9, ret=-1, socket=3
+1757321129.716375|0.140149373001744|[ERROR] 	Error on transmission sendto, ret=-1 to 83.222.26.3:8200/32768, seq #0, 72 bytes
+1757321129.821398|0.140149373001744|[ERROR] Send failed: errno=101, reason=Network is unreachable, ret=-1, socket=3, retries=1
+1757321129.821444|0.140149373001744|[ERROR] 	Send failed: errno=9, ret=-1, socket=3
+1757321129.821458|0.140149373001744|[ERROR] 	Error on transmission sendto, ret=-1 to 83.222.26.3:8200/32768, seq #0, 72 bytes
+1757321129.926125|0.140149373001744|[ERROR] Send failed: errno=101, reason=Network is unreachable, ret=-1, socket=3, retries=1
+1757321129.926179|0.140149373001744|[ERROR] 	Send failed: errno=9, ret=-1, socket=3
+1757321129.926194|0.140149373001744|[ERROR] 	Error on transmission sendto, ret=-1 to 83.222.26.3:8200/32768, seq #0, 72 bytes
+1757321130.026194|0.140149373001744|[ERROR] Send failed: errno=101, reason=Network is unreachable, ret=-1, socket=3, retries=1
+1757321130.026244|0.140149373001744|[ERROR] 	Send failed: errno=9, ret=-1, socket=3
+1757321130.026253|0.140149373001744|[ERROR] 	Error on transmission sendto, ret=-1 to 83.222.26.3:8200/32768, seq #0, 72 bytes
+1757321130.126487|0.140149373001744|[ERROR] Send failed: errno=101, reason=Network is unreachable, ret=-1, socket=3, retries=1
+1757321130.126532|0.140149373001744|[ERROR] 	Send failed: errno=9, ret=-1, socket=3
+1757321130.126546|0.140149373001744|[ERROR] 	Error on transmission sendto, ret=-1 to 83.222.26.3:8200/32768, seq #0, 72 bytes
+1757321130.230463|0.140149373001744|[ERROR] Send failed: errno=101, reason=Network is unreachable, ret=-1, socket=3, retries=1
+1757321130.230483|0.140149373001744|[ERROR] 	Send failed: errno=9, ret=-1, socket=3
+1757321130.230491|0.140149373001744|[ERROR] 	Error on transmission sendto, ret=-1 to 83.222.26.3:8200/32768, seq #0, 72 bytes
+1757321130.331814|0.140149373001744|[ERROR] Send failed: errno=101, reason=Network is unreachable, ret=-1, socket=3, retries=1
+1757321130.331836|0.140149373001744|[ERROR] 	Send failed: errno=9, ret=-1, socket=3
+1757321130.331844|0.140149373001744|[ERROR] 	Error on transmission sendto, ret=-1 to 83.222.26.3:8200/32768, seq #0, 72 bytes
+1757321130.435411|0.140149373001744|[ERROR] Send failed: errno=101, reason=Network is unreachable, ret=-1, socket=3, retries=1
+1757321130.435487|0.140149373001744|[ERROR] 	Send failed: errno=9, ret=-1, socket=3
+1757321130.435500|0.140149373001744|[ERROR] 	Error on transmission sendto, ret=-1 to 83.222.26.3:8200/32768, seq #0, 72 bytes
+1757321130.467122|0.140149373001744|[ERROR] Send failed: errno=101, reason=Network is unreachable, ret=-1, socket=3, retries=1
+1757321326.192465|0.0|[INFO] Starting ristsender version: 30 libRIST library: 1a5013b API version: 4.6.0
+1757321326.192512|0.0|[INFO] Starting in Main Profile Mode
+1757321785.215137|0.0|[INFO] Starting ristsender version: 30 libRIST library: 1a5013b API version: 4.6.0
+1757321785.215202|0.0|[INFO] Starting in Main Profile Mode
+1757321848.378277|0.0|[INFO] Starting ristsender version: 30 libRIST library: 1a5013b API version: 4.6.0
+1757321848.378322|0.0|[INFO] Starting in Main Profile Mode
+1757324431.659376|0.0|[INFO] Starting ristsender version: 30 libRIST library: 1a5013b API version: 4.6.0
+1757324431.659637|0.0|[INFO] Starting in Main Profile Mode
+1757333339.529969|0.0|[INFO] Starting ristsender version: 30 libRIST library: 1a5013b API version: 4.6.0
+1757333339.530323|0.0|[INFO] Starting in Main Profile Mode
+1757333340.150764|0.0|[INFO] Starting ristsender version: 30 libRIST library: 1a5013b API version: 4.6.0
+1757333340.150810|0.0|[INFO] Starting in Main Profile Mode
+1757333340.874647|0.0|[INFO] Starting ristsender version: 30 libRIST library: 1a5013b API version: 4.6.0
+1757333340.874691|0.0|[INFO] Starting in Main Profile Mode
+1757333341.801656|0.0|[INFO] Starting ristsender version: 30 libRIST library: 1a5013b API version: 4.6.0
+1757333341.801703|0.0|[INFO] Starting in Main Profile Mode
+1757333343.122934|0.0|[INFO] Starting ristsender version: 30 libRIST library: 1a5013b API version: 4.6.0
+1757333343.122983|0.0|[INFO] Starting in Main Profile Mode
+1757333345.240223|0.0|[INFO] Starting ristsender version: 30 libRIST library: 1a5013b API version: 4.6.0
+1757333345.240269|0.0|[INFO] Starting in Main Profile Mode
+1757333348.948319|0.0|[INFO] Starting ristsender version: 30 libRIST library: 1a5013b API version: 4.6.0
+1757333348.948362|0.0|[INFO] Starting in Main Profile Mode
+1757333355.851666|0.0|[INFO] Starting ristsender version: 30 libRIST library: 1a5013b API version: 4.6.0
+1757333355.851724|0.0|[INFO] Starting in Main Profile Mode
+1757333369.164572|0.0|[INFO] Starting ristsender version: 30 libRIST library: 1a5013b API version: 4.6.0
+1757333369.164623|0.0|[INFO] Starting in Main Profile Mode
+1757333395.272068|0.0|[INFO] Starting ristsender version: 30 libRIST library: 1a5013b API version: 4.6.0
+1757333395.272144|0.0|[INFO] Starting in Main Profile Mode
+1757333446.996789|0.0|[INFO] Starting ristsender version: 30 libRIST library: 1a5013b API version: 4.6.0
+1757333446.996835|0.0|[INFO] Starting in Main Profile Mode

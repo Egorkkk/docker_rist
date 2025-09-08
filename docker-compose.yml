@@ -2,21 +2,23 @@ services:
   sender:
     build: .
     container_name: rist-sender
-    network_mode: host            # нужно, чтобы контейнер видел wwan0/usbX и мог рулить policy routing
+    network_mode: host
+    userns_mode: host          # <— ВАЖНО: те же UID/NS, что у хоста
     cap_add:
-      - NET_ADMIN                 # ip rule / ip route / iptables
-      - SYS_ADMIN                 # на всякий случай (sysctl и пр.); можно убрать, если не требуется
-#    sysctls:
-#      net.ipv4.conf.all.rp_filter: "0"   # иначе policy routing может резать пакеты
-#      net.ipv4.ip_forward: "1"
-#    command: ["uvicorn","manager:app","--host","0.0.0.0","--port","9080"]
+      - NET_ADMIN
+    # - SYS_ADMIN  # можно убрать; оставь только если нужен sysctl и т.п.
+    # Если sysctl нужен, можно раскомментировать:
+    # sysctls:
+    #   net.ipv4.conf.all.rp_filter: "0"
+    #   net.ipv4.ip_forward: "1"
     volumes:
       - ./config:/data
       - ./logs:/var/log/rist
+      # вариант Б (не обязателен): подсовывать хостовые имена/UID:
+      # - /etc/passwd:/etc/passwd:ro
+      # - /etc/group:/etc/group:ro
+    environment:
+      - TZ=Europe/Amsterdam
+      - PYTHONUNBUFFERED=1
     restart: unless-stopped
-    # Если у тебя есть веб-UI на 8080/RTMP на 1935 — с host-сетью
-    # публиковать порты НЕ нужно: сервис слушает напрямую на хосте.
-    # environment:
-    #   - TZ=Europe/Amsterdam
-    #   - PYTHONUNBUFFERED=1
     

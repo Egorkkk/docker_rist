@@ -1,45 +1,72 @@
 source:
-  mode: test
-  rtmp_url: "rtmp://127.0.0.1:1935/live/stream"
-  uvc_video: "/dev/video0"
-  uvc_audio: "hw:1,0"
+# Example sender config using per-path processes (one ristsender per modem/path)
+source:
+  mode: test             # test | rtmp | uvc
+  rtmp_url: rtmp://127.0.0.1:1935/live/stream
+  uvc_video: /dev/video0
+  uvc_audio: hw:1,0
 
 encode:
-  video_bitrate: "16000k"
-  audio_bitrate: "128k"
+  video_bitrate: 2000k
+  audio_bitrate: 128k
   framerate: 25
   gop_seconds: 2
 
 rist:
-  profile: 1
-  buffer_ms: 2200
-  aes: 128
-  secret: "pass123"
+  profile: 1            # 0 simple, 1 main, 2 advanced
+  buffer_ms: 3200
+  aes: 128              # 0|128|256
+  secret: pass123
+
+  # base port only used if a path doesn't specify udp_port; subsequent paths get +1, +2, ...
   base_udp_port: 10000
-  # ⬇️ вместо peers — режим paths: один и тот же host:port на всех путях
-  peers:
-    - "rist://83.222.26.3:8200?weight=0"
-#    - "rist://83.222.26.3:8200?weight=5"
-#    - "rist://83.222.26.3:8200?weight=5"
-#    - "rist://83.222.26.3:8200?weight=5"
+
+  # NEW: one output URL per PATH; each will be sent by its own ristsender process
+  # Important: set unique 'uid' (system user) per path; create users beforehand, e.g.:
+  #   sudo useradd -r -s /usr/sbin/nologin rist1
+  #   sudo useradd -r -s /usr/sbin/nologin rist2
+  #   ...
+  paths:
+    - name: path1
+      uid: rist1
+      udp_port: 10001
+      url: "rist://83.222.26.3:8200?cname=modem1&weight=0"
+      iface: modem1         # binds this path's mark/rule to bonding.interfaces[name==iface]
+
+    - name: path2
+      uid: rist2
+      udp_port: 10002
+      url: "rist://83.222.26.3:8200?cname=modem2&weight=0"
+      iface: modem2
+
+    - name: path3
+      uid: rist3
+      udp_port: 10003
+      url: "rist://83.222.26.3:8200?cname=modem3&weight=0"
+      iface: modem3
+
+    - name: path4
+      uid: rist4
+      udp_port: 10004
+      url: "rist://83.222.26.3:8200?cname=modem4&weight=0"
+      iface: modem4
 
 logging:
   to_file: true
-  dir: "/var/log/rist"
+  dir: /var/log/rist
   verbose: 3
-  stats_ms: 0
+  stats_ms: 1000
 
 bonding:
   enabled: true
   iptables_chain: RIST_MARK_OUT
+
+  # Interfaces participating in bonding. Each must have a unique table/mark/priority
   interfaces:
-#    - { name: modem1, table: 101, mark: 257, priority: 1010 } # 0x101
-    - { name: modem2, table: 102, mark: 258, priority: 1020 } # 0x102
-#    - { name: modem3, table: 103, mark: 259, priority: 1030 } # 0x103
-#    - { name: modem4, table: 104, mark: 260, priority: 1040 } # 0x104
-  gateways:
-#    modem1: 192.168.8.1
-    modem2: 192.168.14.1
-#    modem3: 192.168.38.1
-#    modem4: 192.168.11.1
-  
+    - { name: modem1, table: 101, mark: 0x101, priority: 1010 }
+    - { name: modem2, table: 102, mark: 0x102, priority: 1020 }
+    - { name: modem3, table: 103, mark: 0x103, priority: 1030 }
+    - { name: modem4, table: 104, mark: 0x104, priority: 1040 }
+
+  # Optional explicit gateways; if omitted, table will be derived from main routes for the device
+  gateways: {}
